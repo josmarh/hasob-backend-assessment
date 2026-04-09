@@ -1,0 +1,12 @@
+/demo-savings-bond-module/vendor
+/hasob-foundation-core-bs-5/vendor
+/demo-savings-bond-portal/vendor
+/demo-savings-bond-portal/.env
+/demo-savings-bond-portal/node_modules
+/demo-savings-bond-portal/.phpunit.result.cache
+
+**/vendor/
+**/node_modules/
+**/.env
+**/.phpunit.result.cache
+/demo-savings-bond-portal/storage/*.key
