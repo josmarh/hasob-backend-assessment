@@ -2618,3 +2618,424 @@
 [2026-04-09 16:33:04] testing.INFO: Local development environment detected.  
 [2026-04-09 16:33:04] testing.INFO: Identified Organization from default organization selected in DB => 42c88739-f6be-41f0-bf67-06b4f8cbb580  
 [2026-04-09 16:33:04] testing.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:47] local.INFO: Local development environment detected.  
+[2026-04-09 17:23:47] local.INFO: Identified Organization from default organization selected in DB => 6fd0005b-5b8b-4ff6-b87e-fb6fe8f17f94  
+[2026-04-09 17:23:47] local.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:47] local.INFO: Local development environment detected.  
+[2026-04-09 17:23:47] local.INFO: Identified Organization from default organization selected in DB => 6fd0005b-5b8b-4ff6-b87e-fb6fe8f17f94  
+[2026-04-09 17:23:47] local.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:47] local.INFO: Local development environment detected.  
+[2026-04-09 17:23:47] local.INFO: Identified Organization from default organization selected in DB => 6fd0005b-5b8b-4ff6-b87e-fb6fe8f17f94  
+[2026-04-09 17:23:47] local.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:47] local.INFO: Local development environment detected.  
+[2026-04-09 17:23:47] local.INFO: Identified Organization from default organization selected in DB => 6fd0005b-5b8b-4ff6-b87e-fb6fe8f17f94  
+[2026-04-09 17:23:47] local.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:47] local.INFO: Local development environment detected.  
+[2026-04-09 17:23:47] local.INFO: Identified Organization from default organization selected in DB => 6fd0005b-5b8b-4ff6-b87e-fb6fe8f17f94  
+[2026-04-09 17:23:47] local.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:47] local.INFO: Local development environment detected.  
+[2026-04-09 17:23:47] local.INFO: Identified Organization from default organization selected in DB => 6fd0005b-5b8b-4ff6-b87e-fb6fe8f17f94  
+[2026-04-09 17:23:47] local.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:47] local.INFO: Local development environment detected.  
+[2026-04-09 17:23:47] local.INFO: Identified Organization from default organization selected in DB => 6fd0005b-5b8b-4ff6-b87e-fb6fe8f17f94  
+[2026-04-09 17:23:47] local.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:47] local.INFO: Local development environment detected.  
+[2026-04-09 17:23:47] local.INFO: Identified Organization from default organization selected in DB => 6fd0005b-5b8b-4ff6-b87e-fb6fe8f17f94  
+[2026-04-09 17:23:47] local.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:47] local.INFO: Local development environment detected.  
+[2026-04-09 17:23:47] local.INFO: Identified Organization from default organization selected in DB => 6fd0005b-5b8b-4ff6-b87e-fb6fe8f17f94  
+[2026-04-09 17:23:47] local.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:47] local.INFO: Local development environment detected.  
+[2026-04-09 17:23:47] local.INFO: Identified Organization from default organization selected in DB => 6fd0005b-5b8b-4ff6-b87e-fb6fe8f17f94  
+[2026-04-09 17:23:47] local.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:47] local.INFO: Local development environment detected.  
+[2026-04-09 17:23:47] local.INFO: Identified Organization from default organization selected in DB => 6fd0005b-5b8b-4ff6-b87e-fb6fe8f17f94  
+[2026-04-09 17:23:47] local.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:47] local.INFO: Local development environment detected.  
+[2026-04-09 17:23:47] local.INFO: Identified Organization from default organization selected in DB => 6fd0005b-5b8b-4ff6-b87e-fb6fe8f17f94  
+[2026-04-09 17:23:47] local.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:47] local.INFO: Local development environment detected.  
+[2026-04-09 17:23:47] local.INFO: Identified Organization from default organization selected in DB => 6fd0005b-5b8b-4ff6-b87e-fb6fe8f17f94  
+[2026-04-09 17:23:47] local.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:47] local.INFO: Local development environment detected.  
+[2026-04-09 17:23:47] local.INFO: Identified Organization from default organization selected in DB => 6fd0005b-5b8b-4ff6-b87e-fb6fe8f17f94  
+[2026-04-09 17:23:47] local.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:47] local.INFO: Local development environment detected.  
+[2026-04-09 17:23:47] local.INFO: Identified Organization from default organization selected in DB => 6fd0005b-5b8b-4ff6-b87e-fb6fe8f17f94  
+[2026-04-09 17:23:47] local.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:47] local.INFO: Local development environment detected.  
+[2026-04-09 17:23:47] local.INFO: Identified Organization from default organization selected in DB => 6fd0005b-5b8b-4ff6-b87e-fb6fe8f17f94  
+[2026-04-09 17:23:47] local.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:47] local.INFO: Local development environment detected.  
+[2026-04-09 17:23:47] local.INFO: Identified Organization from default organization selected in DB => 6fd0005b-5b8b-4ff6-b87e-fb6fe8f17f94  
+[2026-04-09 17:23:47] local.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:47] local.INFO: Local development environment detected.  
+[2026-04-09 17:23:47] local.INFO: Identified Organization from default organization selected in DB => 6fd0005b-5b8b-4ff6-b87e-fb6fe8f17f94  
+[2026-04-09 17:23:47] local.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:47] local.INFO: Local development environment detected.  
+[2026-04-09 17:23:47] local.INFO: Identified Organization from default organization selected in DB => 6fd0005b-5b8b-4ff6-b87e-fb6fe8f17f94  
+[2026-04-09 17:23:47] local.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:47] local.INFO: Local development environment detected.  
+[2026-04-09 17:23:47] local.INFO: Identified Organization from default organization selected in DB => 6fd0005b-5b8b-4ff6-b87e-fb6fe8f17f94  
+[2026-04-09 17:23:47] local.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:47] local.INFO: Local development environment detected.  
+[2026-04-09 17:23:47] local.INFO: Identified Organization from default organization selected in DB => 6fd0005b-5b8b-4ff6-b87e-fb6fe8f17f94  
+[2026-04-09 17:23:47] local.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:47] local.INFO: Local development environment detected.  
+[2026-04-09 17:23:47] local.INFO: Identified Organization from default organization selected in DB => 6fd0005b-5b8b-4ff6-b87e-fb6fe8f17f94  
+[2026-04-09 17:23:47] local.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:47] local.INFO: Local development environment detected.  
+[2026-04-09 17:23:47] local.INFO: Identified Organization from default organization selected in DB => 6fd0005b-5b8b-4ff6-b87e-fb6fe8f17f94  
+[2026-04-09 17:23:47] local.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:47] local.INFO: Local development environment detected.  
+[2026-04-09 17:23:47] local.INFO: Identified Organization from default organization selected in DB => 6fd0005b-5b8b-4ff6-b87e-fb6fe8f17f94  
+[2026-04-09 17:23:47] local.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:47] local.INFO: Local development environment detected.  
+[2026-04-09 17:23:47] local.INFO: Identified Organization from default organization selected in DB => 6fd0005b-5b8b-4ff6-b87e-fb6fe8f17f94  
+[2026-04-09 17:23:47] local.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:47] local.INFO: Local development environment detected.  
+[2026-04-09 17:23:47] local.INFO: Identified Organization from default organization selected in DB => 6fd0005b-5b8b-4ff6-b87e-fb6fe8f17f94  
+[2026-04-09 17:23:47] local.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:47] local.INFO: Local development environment detected.  
+[2026-04-09 17:23:47] local.INFO: Identified Organization from default organization selected in DB => 6fd0005b-5b8b-4ff6-b87e-fb6fe8f17f94  
+[2026-04-09 17:23:47] local.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:47] local.INFO: Local development environment detected.  
+[2026-04-09 17:23:47] local.INFO: Identified Organization from default organization selected in DB => 6fd0005b-5b8b-4ff6-b87e-fb6fe8f17f94  
+[2026-04-09 17:23:47] local.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:47] local.INFO: Local development environment detected.  
+[2026-04-09 17:23:47] local.INFO: Identified Organization from default organization selected in DB => 6fd0005b-5b8b-4ff6-b87e-fb6fe8f17f94  
+[2026-04-09 17:23:47] local.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:47] local.INFO: Local development environment detected.  
+[2026-04-09 17:23:47] local.INFO: Identified Organization from default organization selected in DB => 6fd0005b-5b8b-4ff6-b87e-fb6fe8f17f94  
+[2026-04-09 17:23:47] local.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:47] local.INFO: Local development environment detected.  
+[2026-04-09 17:23:47] local.INFO: Identified Organization from default organization selected in DB => 6fd0005b-5b8b-4ff6-b87e-fb6fe8f17f94  
+[2026-04-09 17:23:47] local.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:47] local.INFO: Local development environment detected.  
+[2026-04-09 17:23:47] local.INFO: Identified Organization from default organization selected in DB => 6fd0005b-5b8b-4ff6-b87e-fb6fe8f17f94  
+[2026-04-09 17:23:47] local.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:47] local.INFO: Local development environment detected.  
+[2026-04-09 17:23:47] local.INFO: Identified Organization from default organization selected in DB => 6fd0005b-5b8b-4ff6-b87e-fb6fe8f17f94  
+[2026-04-09 17:23:47] local.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:47] local.INFO: Local development environment detected.  
+[2026-04-09 17:23:47] local.INFO: Identified Organization from default organization selected in DB => 6fd0005b-5b8b-4ff6-b87e-fb6fe8f17f94  
+[2026-04-09 17:23:47] local.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:47] local.INFO: Local development environment detected.  
+[2026-04-09 17:23:47] local.INFO: Identified Organization from default organization selected in DB => 6fd0005b-5b8b-4ff6-b87e-fb6fe8f17f94  
+[2026-04-09 17:23:47] local.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:47] local.INFO: Local development environment detected.  
+[2026-04-09 17:23:47] local.INFO: Identified Organization from default organization selected in DB => 6fd0005b-5b8b-4ff6-b87e-fb6fe8f17f94  
+[2026-04-09 17:23:47] local.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:47] local.INFO: Local development environment detected.  
+[2026-04-09 17:23:47] local.INFO: Identified Organization from default organization selected in DB => 6fd0005b-5b8b-4ff6-b87e-fb6fe8f17f94  
+[2026-04-09 17:23:47] local.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:47] local.INFO: Local development environment detected.  
+[2026-04-09 17:23:47] local.INFO: Identified Organization from default organization selected in DB => 6fd0005b-5b8b-4ff6-b87e-fb6fe8f17f94  
+[2026-04-09 17:23:47] local.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:47] local.INFO: Local development environment detected.  
+[2026-04-09 17:23:47] local.INFO: Identified Organization from default organization selected in DB => 6fd0005b-5b8b-4ff6-b87e-fb6fe8f17f94  
+[2026-04-09 17:23:47] local.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:47] local.INFO: Local development environment detected.  
+[2026-04-09 17:23:47] local.INFO: Identified Organization from default organization selected in DB => 6fd0005b-5b8b-4ff6-b87e-fb6fe8f17f94  
+[2026-04-09 17:23:47] local.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:47] local.INFO: Local development environment detected.  
+[2026-04-09 17:23:47] local.INFO: Identified Organization from default organization selected in DB => 6fd0005b-5b8b-4ff6-b87e-fb6fe8f17f94  
+[2026-04-09 17:23:47] local.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:47] local.INFO: Local development environment detected.  
+[2026-04-09 17:23:47] local.INFO: Identified Organization from default organization selected in DB => 6fd0005b-5b8b-4ff6-b87e-fb6fe8f17f94  
+[2026-04-09 17:23:47] local.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:47] local.INFO: Local development environment detected.  
+[2026-04-09 17:23:47] local.INFO: Identified Organization from default organization selected in DB => 6fd0005b-5b8b-4ff6-b87e-fb6fe8f17f94  
+[2026-04-09 17:23:47] local.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:47] local.INFO: Local development environment detected.  
+[2026-04-09 17:23:47] local.INFO: Identified Organization from default organization selected in DB => 6fd0005b-5b8b-4ff6-b87e-fb6fe8f17f94  
+[2026-04-09 17:23:47] local.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:47] local.INFO: Local development environment detected.  
+[2026-04-09 17:23:47] local.INFO: Identified Organization from default organization selected in DB => 6fd0005b-5b8b-4ff6-b87e-fb6fe8f17f94  
+[2026-04-09 17:23:47] local.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:47] local.INFO: Local development environment detected.  
+[2026-04-09 17:23:47] local.INFO: Identified Organization from default organization selected in DB => 6fd0005b-5b8b-4ff6-b87e-fb6fe8f17f94  
+[2026-04-09 17:23:47] local.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:47] local.INFO: Local development environment detected.  
+[2026-04-09 17:23:47] local.INFO: Identified Organization from default organization selected in DB => 6fd0005b-5b8b-4ff6-b87e-fb6fe8f17f94  
+[2026-04-09 17:23:47] local.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:48] testing.ERROR: Unable to set Organization ID as organizations table doesn't exist on DB  
+[2026-04-09 17:23:48] testing.ERROR: Unable to set Organization ID as organizations table doesn't exist on DB  
+[2026-04-09 17:23:48] testing.DEBUG: Creating event for {"org":"app","domain":"test","full_url":"www.app.test","subdomain":"sub","is_local_default_organization":true,"created_at":"2026-04-09T17:23:48.000000Z","updated_at":"2026-04-09T17:23:48.000000Z"} detected  
+[2026-04-09 17:23:48] testing.DEBUG: Primary GUID created == 3b688eb3-ca8a-46e9-8997-00c9653779fb  
+[2026-04-09 17:23:48] testing.DEBUG: Creating event for {"key":"ict-admin","long_name":"ICT Admin","email":"ict-admin@app.com","telephone":"07085554141","physical_location":"2nd Floor, Room 20 - 28","organization_id":"3b688eb3-ca8a-46e9-8997-00c9653779fb"} detected  
+[2026-04-09 17:23:48] testing.DEBUG: Primary GUID created == d2a87b59-c5cd-4ed3-bffe-5927461218c7  
+[2026-04-09 17:23:48] testing.DEBUG: Creating event for {"email":"admin@app.com","telephone":"07063321200","first_name":"Admin","last_name":"Admin","organization_id":"3b688eb3-ca8a-46e9-8997-00c9653779fb","last_loggedin_at":"2026-04-09T17:23:48.000000Z","full_name":" Admin, Admin "} detected  
+[2026-04-09 17:23:48] testing.DEBUG: Primary GUID created == 18a008f1-5351-4ab8-aaac-4cf2e493007b  
+[2026-04-09 17:23:48] testing.INFO: Identified Host => localhost  
+[2026-04-09 17:23:48] testing.INFO: Local development environment detected.  
+[2026-04-09 17:23:48] testing.INFO: Identified Organization from default organization selected in DB => 3b688eb3-ca8a-46e9-8997-00c9653779fb  
+[2026-04-09 17:23:48] testing.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:48] testing.ERROR: Unable to set Organization ID as organizations table doesn't exist on DB  
+[2026-04-09 17:23:48] testing.ERROR: Unable to set Organization ID as organizations table doesn't exist on DB  
+[2026-04-09 17:23:48] testing.DEBUG: Creating event for {"org":"app","domain":"test","full_url":"www.app.test","subdomain":"sub","is_local_default_organization":true,"created_at":"2026-04-09T17:23:48.000000Z","updated_at":"2026-04-09T17:23:48.000000Z"} detected  
+[2026-04-09 17:23:48] testing.DEBUG: Primary GUID created == de94b22a-86b5-4913-8c4c-979767da626f  
+[2026-04-09 17:23:48] testing.DEBUG: Creating event for {"key":"ict-admin","long_name":"ICT Admin","email":"ict-admin@app.com","telephone":"07085554141","physical_location":"2nd Floor, Room 20 - 28","organization_id":"de94b22a-86b5-4913-8c4c-979767da626f"} detected  
+[2026-04-09 17:23:48] testing.DEBUG: Primary GUID created == 3441c2f7-80cc-4c21-bfb1-80e34b087e7d  
+[2026-04-09 17:23:48] testing.DEBUG: Creating event for {"email":"admin@app.com","telephone":"07063321200","first_name":"Admin","last_name":"Admin","organization_id":"de94b22a-86b5-4913-8c4c-979767da626f","last_loggedin_at":"2026-04-09T17:23:48.000000Z","full_name":" Admin, Admin "} detected  
+[2026-04-09 17:23:48] testing.DEBUG: Primary GUID created == 7b4293fd-2b1b-4bc2-93f9-42441932117d  
+[2026-04-09 17:23:48] testing.INFO: Identified Host => localhost  
+[2026-04-09 17:23:48] testing.INFO: Local development environment detected.  
+[2026-04-09 17:23:48] testing.INFO: Identified Organization from default organization selected in DB => de94b22a-86b5-4913-8c4c-979767da626f  
+[2026-04-09 17:23:48] testing.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:48] testing.ERROR: Unable to set Organization ID as organizations table doesn't exist on DB  
+[2026-04-09 17:23:48] testing.ERROR: Unable to set Organization ID as organizations table doesn't exist on DB  
+[2026-04-09 17:23:48] testing.DEBUG: Creating event for {"org":"app","domain":"test","full_url":"www.app.test","subdomain":"sub","is_local_default_organization":true,"created_at":"2026-04-09T17:23:48.000000Z","updated_at":"2026-04-09T17:23:48.000000Z"} detected  
+[2026-04-09 17:23:48] testing.DEBUG: Primary GUID created == 0804cd02-a626-4c6c-9f66-568a2e67b415  
+[2026-04-09 17:23:48] testing.DEBUG: Creating event for {"key":"ict-admin","long_name":"ICT Admin","email":"ict-admin@app.com","telephone":"07085554141","physical_location":"2nd Floor, Room 20 - 28","organization_id":"0804cd02-a626-4c6c-9f66-568a2e67b415"} detected  
+[2026-04-09 17:23:48] testing.DEBUG: Primary GUID created == 6a8720ed-1272-4cc0-adaf-0d4da80c0bc1  
+[2026-04-09 17:23:48] testing.DEBUG: Creating event for {"email":"admin@app.com","telephone":"07063321200","first_name":"Admin","last_name":"Admin","organization_id":"0804cd02-a626-4c6c-9f66-568a2e67b415","last_loggedin_at":"2026-04-09T17:23:48.000000Z","full_name":" Admin, Admin "} detected  
+[2026-04-09 17:23:48] testing.DEBUG: Primary GUID created == 890c7c39-0199-48a2-9f19-964468834adc  
+[2026-04-09 17:23:48] testing.INFO: Identified Host => localhost  
+[2026-04-09 17:23:48] testing.INFO: Local development environment detected.  
+[2026-04-09 17:23:48] testing.INFO: Identified Organization from default organization selected in DB => 0804cd02-a626-4c6c-9f66-568a2e67b415  
+[2026-04-09 17:23:48] testing.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:48] testing.ERROR: Unable to set Organization ID as organizations table doesn't exist on DB  
+[2026-04-09 17:23:48] testing.ERROR: Unable to set Organization ID as organizations table doesn't exist on DB  
+[2026-04-09 17:23:48] testing.DEBUG: Creating event for {"org":"app","domain":"test","full_url":"www.app.test","subdomain":"sub","is_local_default_organization":true,"created_at":"2026-04-09T17:23:48.000000Z","updated_at":"2026-04-09T17:23:48.000000Z"} detected  
+[2026-04-09 17:23:48] testing.DEBUG: Primary GUID created == 272d4cca-6664-4051-b187-dd7bcfe4fa5e  
+[2026-04-09 17:23:48] testing.DEBUG: Creating event for {"key":"ict-admin","long_name":"ICT Admin","email":"ict-admin@app.com","telephone":"07085554141","physical_location":"2nd Floor, Room 20 - 28","organization_id":"272d4cca-6664-4051-b187-dd7bcfe4fa5e"} detected  
+[2026-04-09 17:23:48] testing.DEBUG: Primary GUID created == dde906b2-ff8b-47fb-8ae3-7ea1b89e9488  
+[2026-04-09 17:23:48] testing.DEBUG: Creating event for {"email":"admin@app.com","telephone":"07063321200","first_name":"Admin","last_name":"Admin","organization_id":"272d4cca-6664-4051-b187-dd7bcfe4fa5e","last_loggedin_at":"2026-04-09T17:23:48.000000Z","full_name":" Admin, Admin "} detected  
+[2026-04-09 17:23:48] testing.DEBUG: Primary GUID created == 546f5553-8a8b-4b84-85e9-5069135b3b03  
+[2026-04-09 17:23:48] testing.INFO: Identified Host => localhost  
+[2026-04-09 17:23:48] testing.INFO: Local development environment detected.  
+[2026-04-09 17:23:48] testing.INFO: Identified Organization from default organization selected in DB => 272d4cca-6664-4051-b187-dd7bcfe4fa5e  
+[2026-04-09 17:23:48] testing.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:48] testing.INFO: Local development environment detected.  
+[2026-04-09 17:23:48] testing.INFO: Identified Organization from default organization selected in DB => 272d4cca-6664-4051-b187-dd7bcfe4fa5e  
+[2026-04-09 17:23:48] testing.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:48] testing.DEBUG: Creating event for {"organization_id":"272d4cca-6664-4051-b187-dd7bcfe4fa5e","status":"active","offer_title":"offer@test.com","price_per_unit":"200.00","max_units_per_investor":20,"interest_rate_pct":"3.50","offer_start_date":"2026-04-10","offer_end_date":"2026-04-30","offer_settlement_date":"2026-04-15","offer_maturity_date":"2026-05-10","tenor_years":1} detected  
+[2026-04-09 17:23:48] testing.DEBUG: Primary GUID created == 2166c01b-b873-4ebf-8775-dcceaecd9ea9  
+[2026-04-09 17:23:48] testing.ERROR: Unable to set Organization ID as organizations table doesn't exist on DB  
+[2026-04-09 17:23:48] testing.ERROR: Unable to set Organization ID as organizations table doesn't exist on DB  
+[2026-04-09 17:23:48] testing.DEBUG: Creating event for {"org":"app","domain":"test","full_url":"www.app.test","subdomain":"sub","is_local_default_organization":true,"created_at":"2026-04-09T17:23:48.000000Z","updated_at":"2026-04-09T17:23:48.000000Z"} detected  
+[2026-04-09 17:23:48] testing.DEBUG: Primary GUID created == 26477f91-97f4-4c98-a0de-7c45715824aa  
+[2026-04-09 17:23:48] testing.DEBUG: Creating event for {"key":"ict-admin","long_name":"ICT Admin","email":"ict-admin@app.com","telephone":"07085554141","physical_location":"2nd Floor, Room 20 - 28","organization_id":"26477f91-97f4-4c98-a0de-7c45715824aa"} detected  
+[2026-04-09 17:23:48] testing.DEBUG: Primary GUID created == 829355bc-b274-4837-9f7b-450bb32bc73b  
+[2026-04-09 17:23:48] testing.DEBUG: Creating event for {"email":"admin@app.com","telephone":"07063321200","first_name":"Admin","last_name":"Admin","organization_id":"26477f91-97f4-4c98-a0de-7c45715824aa","last_loggedin_at":"2026-04-09T17:23:48.000000Z","full_name":" Admin, Admin "} detected  
+[2026-04-09 17:23:48] testing.DEBUG: Primary GUID created == 58a14869-9915-4dc3-9098-ed1227ca266f  
+[2026-04-09 17:23:48] testing.INFO: Identified Host => localhost  
+[2026-04-09 17:23:48] testing.INFO: Local development environment detected.  
+[2026-04-09 17:23:48] testing.INFO: Identified Organization from default organization selected in DB => 26477f91-97f4-4c98-a0de-7c45715824aa  
+[2026-04-09 17:23:48] testing.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:48] testing.INFO: Local development environment detected.  
+[2026-04-09 17:23:48] testing.INFO: Identified Organization from default organization selected in DB => 26477f91-97f4-4c98-a0de-7c45715824aa  
+[2026-04-09 17:23:48] testing.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:48] testing.DEBUG: Creating event for {"organization_id":"26477f91-97f4-4c98-a0de-7c45715824aa","status":"active","offer_title":"offer@test.com","price_per_unit":"200.00","max_units_per_investor":20,"interest_rate_pct":"3.50","offer_start_date":"2026-04-10","offer_end_date":"2026-04-30","offer_settlement_date":"2026-04-15","offer_maturity_date":"2026-05-10","tenor_years":1} detected  
+[2026-04-09 17:23:48] testing.DEBUG: Primary GUID created == 91ab936e-7096-4015-9072-b229c0c86547  
+[2026-04-09 17:23:48] testing.INFO: Identified Host => localhost  
+[2026-04-09 17:23:48] testing.INFO: Local development environment detected.  
+[2026-04-09 17:23:48] testing.INFO: Identified Organization from default organization selected in DB => 26477f91-97f4-4c98-a0de-7c45715824aa  
+[2026-04-09 17:23:48] testing.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:48] testing.INFO: Local development environment detected.  
+[2026-04-09 17:23:48] testing.INFO: Identified Organization from default organization selected in DB => 26477f91-97f4-4c98-a0de-7c45715824aa  
+[2026-04-09 17:23:48] testing.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:48] testing.INFO: Local development environment detected.  
+[2026-04-09 17:23:48] testing.INFO: Identified Organization from default organization selected in DB => 26477f91-97f4-4c98-a0de-7c45715824aa  
+[2026-04-09 17:23:48] testing.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:48] testing.ERROR: Unable to set Organization ID as organizations table doesn't exist on DB  
+[2026-04-09 17:23:48] testing.ERROR: Unable to set Organization ID as organizations table doesn't exist on DB  
+[2026-04-09 17:23:48] testing.DEBUG: Creating event for {"org":"app","domain":"test","full_url":"www.app.test","subdomain":"sub","is_local_default_organization":true,"created_at":"2026-04-09T17:23:48.000000Z","updated_at":"2026-04-09T17:23:48.000000Z"} detected  
+[2026-04-09 17:23:48] testing.DEBUG: Primary GUID created == 9f89f0a5-cc4a-4138-b94b-a48aeee73ef2  
+[2026-04-09 17:23:48] testing.DEBUG: Creating event for {"key":"ict-admin","long_name":"ICT Admin","email":"ict-admin@app.com","telephone":"07085554141","physical_location":"2nd Floor, Room 20 - 28","organization_id":"9f89f0a5-cc4a-4138-b94b-a48aeee73ef2"} detected  
+[2026-04-09 17:23:48] testing.DEBUG: Primary GUID created == 301d91ef-7650-405a-ad47-89e072505c26  
+[2026-04-09 17:23:48] testing.DEBUG: Creating event for {"email":"admin@app.com","telephone":"07063321200","first_name":"Admin","last_name":"Admin","organization_id":"9f89f0a5-cc4a-4138-b94b-a48aeee73ef2","last_loggedin_at":"2026-04-09T17:23:48.000000Z","full_name":" Admin, Admin "} detected  
+[2026-04-09 17:23:48] testing.DEBUG: Primary GUID created == 5ebe27bd-eead-47ca-ae5e-9a19c2b1c8c0  
+[2026-04-09 17:23:48] testing.INFO: Identified Host => localhost  
+[2026-04-09 17:23:48] testing.INFO: Local development environment detected.  
+[2026-04-09 17:23:48] testing.INFO: Identified Organization from default organization selected in DB => 9f89f0a5-cc4a-4138-b94b-a48aeee73ef2  
+[2026-04-09 17:23:48] testing.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:48] testing.INFO: Local development environment detected.  
+[2026-04-09 17:23:48] testing.INFO: Identified Organization from default organization selected in DB => 9f89f0a5-cc4a-4138-b94b-a48aeee73ef2  
+[2026-04-09 17:23:48] testing.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:48] testing.DEBUG: Creating event for {"organization_id":"9f89f0a5-cc4a-4138-b94b-a48aeee73ef2","status":"active","offer_title":"offer@test.com","price_per_unit":"200.00","max_units_per_investor":20,"interest_rate_pct":"3.50","offer_start_date":"2026-04-10","offer_end_date":"2026-04-30","offer_settlement_date":"2026-04-15","offer_maturity_date":"2026-05-10","tenor_years":1} detected  
+[2026-04-09 17:23:48] testing.DEBUG: Primary GUID created == 21e4ac7e-91b4-4704-8a85-300b547897f1  
+[2026-04-09 17:23:48] testing.INFO: Identified Host => localhost  
+[2026-04-09 17:23:48] testing.INFO: Local development environment detected.  
+[2026-04-09 17:23:48] testing.INFO: Identified Organization from default organization selected in DB => 9f89f0a5-cc4a-4138-b94b-a48aeee73ef2  
+[2026-04-09 17:23:48] testing.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:48] testing.INFO: Local development environment detected.  
+[2026-04-09 17:23:48] testing.INFO: Identified Organization from default organization selected in DB => 9f89f0a5-cc4a-4138-b94b-a48aeee73ef2  
+[2026-04-09 17:23:48] testing.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:48] testing.INFO: Local development environment detected.  
+[2026-04-09 17:23:48] testing.INFO: Identified Organization from default organization selected in DB => 9f89f0a5-cc4a-4138-b94b-a48aeee73ef2  
+[2026-04-09 17:23:48] testing.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:48] testing.ERROR: Unable to set Organization ID as organizations table doesn't exist on DB  
+[2026-04-09 17:23:48] testing.ERROR: Unable to set Organization ID as organizations table doesn't exist on DB  
+[2026-04-09 17:23:48] testing.DEBUG: Creating event for {"org":"app","domain":"test","full_url":"www.app.test","subdomain":"sub","is_local_default_organization":true,"created_at":"2026-04-09T17:23:48.000000Z","updated_at":"2026-04-09T17:23:48.000000Z"} detected  
+[2026-04-09 17:23:48] testing.DEBUG: Primary GUID created == f4746bcb-6b7c-4739-b497-30cc72e5cd84  
+[2026-04-09 17:23:48] testing.DEBUG: Creating event for {"key":"ict-admin","long_name":"ICT Admin","email":"ict-admin@app.com","telephone":"07085554141","physical_location":"2nd Floor, Room 20 - 28","organization_id":"f4746bcb-6b7c-4739-b497-30cc72e5cd84"} detected  
+[2026-04-09 17:23:48] testing.DEBUG: Primary GUID created == f5cebea9-0f89-414e-881d-b05726736db8  
+[2026-04-09 17:23:48] testing.DEBUG: Creating event for {"email":"admin@app.com","telephone":"07063321200","first_name":"Admin","last_name":"Admin","organization_id":"f4746bcb-6b7c-4739-b497-30cc72e5cd84","last_loggedin_at":"2026-04-09T17:23:48.000000Z","full_name":" Admin, Admin "} detected  
+[2026-04-09 17:23:48] testing.DEBUG: Primary GUID created == 2e601d86-e6aa-4bb4-a4b2-ad5e1cbda1fb  
+[2026-04-09 17:23:48] testing.INFO: Identified Host => localhost  
+[2026-04-09 17:23:48] testing.INFO: Local development environment detected.  
+[2026-04-09 17:23:48] testing.INFO: Identified Organization from default organization selected in DB => f4746bcb-6b7c-4739-b497-30cc72e5cd84  
+[2026-04-09 17:23:48] testing.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:48] testing.INFO: Local development environment detected.  
+[2026-04-09 17:23:48] testing.INFO: Identified Organization from default organization selected in DB => f4746bcb-6b7c-4739-b497-30cc72e5cd84  
+[2026-04-09 17:23:48] testing.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:48] testing.DEBUG: Creating event for {"organization_id":"f4746bcb-6b7c-4739-b497-30cc72e5cd84","status":"active","offer_title":"offer@test.com","price_per_unit":"200.00","max_units_per_investor":20,"interest_rate_pct":"3.50","offer_start_date":"2026-04-10","offer_end_date":"2026-04-30","offer_settlement_date":"2026-04-15","offer_maturity_date":"2026-05-10","tenor_years":1} detected  
+[2026-04-09 17:23:48] testing.DEBUG: Primary GUID created == 09347fc9-43fd-4633-9681-250b2363f06d  
+[2026-04-09 17:23:48] testing.INFO: Identified Host => localhost  
+[2026-04-09 17:23:48] testing.INFO: Local development environment detected.  
+[2026-04-09 17:23:48] testing.INFO: Identified Organization from default organization selected in DB => f4746bcb-6b7c-4739-b497-30cc72e5cd84  
+[2026-04-09 17:23:48] testing.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:48] testing.INFO: Local development environment detected.  
+[2026-04-09 17:23:48] testing.INFO: Identified Organization from default organization selected in DB => f4746bcb-6b7c-4739-b497-30cc72e5cd84  
+[2026-04-09 17:23:48] testing.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:48] testing.INFO: Local development environment detected.  
+[2026-04-09 17:23:48] testing.INFO: Identified Organization from default organization selected in DB => f4746bcb-6b7c-4739-b497-30cc72e5cd84  
+[2026-04-09 17:23:48] testing.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:48] testing.ERROR: Unable to set Organization ID as organizations table doesn't exist on DB  
+[2026-04-09 17:23:48] testing.ERROR: Unable to set Organization ID as organizations table doesn't exist on DB  
+[2026-04-09 17:23:49] testing.DEBUG: Creating event for {"org":"app","domain":"test","full_url":"www.app.test","subdomain":"sub","is_local_default_organization":true,"created_at":"2026-04-09T17:23:49.000000Z","updated_at":"2026-04-09T17:23:49.000000Z"} detected  
+[2026-04-09 17:23:49] testing.DEBUG: Primary GUID created == 63a3ce56-a672-46a1-96dd-4e48e06cc8e8  
+[2026-04-09 17:23:49] testing.DEBUG: Creating event for {"key":"ict-admin","long_name":"ICT Admin","email":"ict-admin@app.com","telephone":"07085554141","physical_location":"2nd Floor, Room 20 - 28","organization_id":"63a3ce56-a672-46a1-96dd-4e48e06cc8e8"} detected  
+[2026-04-09 17:23:49] testing.DEBUG: Primary GUID created == 94dcaa7e-d1b1-40a7-ac98-2d1d10e54feb  
+[2026-04-09 17:23:49] testing.DEBUG: Creating event for {"email":"admin@app.com","telephone":"07063321200","first_name":"Admin","last_name":"Admin","organization_id":"63a3ce56-a672-46a1-96dd-4e48e06cc8e8","last_loggedin_at":"2026-04-09T17:23:49.000000Z","full_name":" Admin, Admin "} detected  
+[2026-04-09 17:23:49] testing.DEBUG: Primary GUID created == 0f643f28-b247-45c0-80fa-80e17e091855  
+[2026-04-09 17:23:49] testing.INFO: Identified Host => localhost  
+[2026-04-09 17:23:49] testing.INFO: Local development environment detected.  
+[2026-04-09 17:23:49] testing.INFO: Identified Organization from default organization selected in DB => 63a3ce56-a672-46a1-96dd-4e48e06cc8e8  
+[2026-04-09 17:23:49] testing.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:49] testing.INFO: Local development environment detected.  
+[2026-04-09 17:23:49] testing.INFO: Identified Organization from default organization selected in DB => 63a3ce56-a672-46a1-96dd-4e48e06cc8e8  
+[2026-04-09 17:23:49] testing.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:49] testing.DEBUG: Creating event for {"organization_id":"63a3ce56-a672-46a1-96dd-4e48e06cc8e8","status":"active","offer_title":"offer@test.com","price_per_unit":"200.00","max_units_per_investor":20,"interest_rate_pct":"3.50","offer_start_date":"2026-04-10","offer_end_date":"2026-04-30","offer_settlement_date":"2026-04-15","offer_maturity_date":"2026-05-10","tenor_years":1} detected  
+[2026-04-09 17:23:49] testing.DEBUG: Primary GUID created == f348748b-f5a8-486a-9379-30daf13afeb9  
+[2026-04-09 17:23:49] testing.INFO: Identified Host => localhost  
+[2026-04-09 17:23:49] testing.INFO: Local development environment detected.  
+[2026-04-09 17:23:49] testing.INFO: Identified Organization from default organization selected in DB => 63a3ce56-a672-46a1-96dd-4e48e06cc8e8  
+[2026-04-09 17:23:49] testing.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:49] testing.INFO: Local development environment detected.  
+[2026-04-09 17:23:49] testing.INFO: Identified Organization from default organization selected in DB => 63a3ce56-a672-46a1-96dd-4e48e06cc8e8  
+[2026-04-09 17:23:49] testing.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:49] testing.INFO: Local development environment detected.  
+[2026-04-09 17:23:49] testing.INFO: Identified Organization from default organization selected in DB => 63a3ce56-a672-46a1-96dd-4e48e06cc8e8  
+[2026-04-09 17:23:49] testing.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:49] testing.ERROR: Unable to set Organization ID as organizations table doesn't exist on DB  
+[2026-04-09 17:23:49] testing.ERROR: Unable to set Organization ID as organizations table doesn't exist on DB  
+[2026-04-09 17:23:49] testing.DEBUG: Creating event for {"org":"app","domain":"test","full_url":"www.app.test","subdomain":"sub","is_local_default_organization":true,"created_at":"2026-04-09T17:23:49.000000Z","updated_at":"2026-04-09T17:23:49.000000Z"} detected  
+[2026-04-09 17:23:49] testing.DEBUG: Primary GUID created == a7b04757-36a5-4f46-adea-09fb071f6ddb  
+[2026-04-09 17:23:49] testing.DEBUG: Creating event for {"key":"ict-admin","long_name":"ICT Admin","email":"ict-admin@app.com","telephone":"07085554141","physical_location":"2nd Floor, Room 20 - 28","organization_id":"a7b04757-36a5-4f46-adea-09fb071f6ddb"} detected  
+[2026-04-09 17:23:49] testing.DEBUG: Primary GUID created == a28e1c5e-2410-42ab-b7e3-a8369857c078  
+[2026-04-09 17:23:49] testing.DEBUG: Creating event for {"email":"admin@app.com","telephone":"07063321200","first_name":"Admin","last_name":"Admin","organization_id":"a7b04757-36a5-4f46-adea-09fb071f6ddb","last_loggedin_at":"2026-04-09T17:23:49.000000Z","full_name":" Admin, Admin "} detected  
+[2026-04-09 17:23:49] testing.DEBUG: Primary GUID created == 921a0bd9-f2ef-4bd7-b8e8-e11c05404f86  
+[2026-04-09 17:23:49] testing.INFO: Local development environment detected.  
+[2026-04-09 17:23:49] testing.INFO: Identified Organization from default organization selected in DB => a7b04757-36a5-4f46-adea-09fb071f6ddb  
+[2026-04-09 17:23:49] testing.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:49] testing.DEBUG: Creating event for {"organization_id":"a7b04757-36a5-4f46-adea-09fb071f6ddb","status":"active","offer_title":"test@app.com"} detected  
+[2026-04-09 17:23:49] testing.DEBUG: Primary GUID created == 9f22d0fd-1d88-4ff5-8ba8-448d1067628e  
+[2026-04-09 17:23:49] testing.ERROR: Unable to set Organization ID as organizations table doesn't exist on DB  
+[2026-04-09 17:23:49] testing.ERROR: Unable to set Organization ID as organizations table doesn't exist on DB  
+[2026-04-09 17:23:49] testing.DEBUG: Creating event for {"org":"app","domain":"test","full_url":"www.app.test","subdomain":"sub","is_local_default_organization":true,"created_at":"2026-04-09T17:23:49.000000Z","updated_at":"2026-04-09T17:23:49.000000Z"} detected  
+[2026-04-09 17:23:49] testing.DEBUG: Primary GUID created == 5b17a537-52a6-4d57-a418-05bd6d6fffcc  
+[2026-04-09 17:23:49] testing.DEBUG: Creating event for {"key":"ict-admin","long_name":"ICT Admin","email":"ict-admin@app.com","telephone":"07085554141","physical_location":"2nd Floor, Room 20 - 28","organization_id":"5b17a537-52a6-4d57-a418-05bd6d6fffcc"} detected  
+[2026-04-09 17:23:49] testing.DEBUG: Primary GUID created == 6c711080-0c27-406a-8fe7-85a0c2a75da9  
+[2026-04-09 17:23:49] testing.DEBUG: Creating event for {"email":"admin@app.com","telephone":"07063321200","first_name":"Admin","last_name":"Admin","organization_id":"5b17a537-52a6-4d57-a418-05bd6d6fffcc","last_loggedin_at":"2026-04-09T17:23:49.000000Z","full_name":" Admin, Admin "} detected  
+[2026-04-09 17:23:49] testing.DEBUG: Primary GUID created == f7cb5bd3-b09d-422b-98c7-c58c47bc3d4d  
+[2026-04-09 17:23:49] testing.INFO: Local development environment detected.  
+[2026-04-09 17:23:49] testing.INFO: Identified Organization from default organization selected in DB => 5b17a537-52a6-4d57-a418-05bd6d6fffcc  
+[2026-04-09 17:23:49] testing.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:49] testing.DEBUG: Creating event for {"organization_id":"5b17a537-52a6-4d57-a418-05bd6d6fffcc","status":"active","offer_title":"test@app.com"} detected  
+[2026-04-09 17:23:49] testing.DEBUG: Primary GUID created == 1763520a-909a-495e-aee4-cb69b110843f  
+[2026-04-09 17:23:49] testing.INFO: Local development environment detected.  
+[2026-04-09 17:23:49] testing.INFO: Identified Organization from default organization selected in DB => 5b17a537-52a6-4d57-a418-05bd6d6fffcc  
+[2026-04-09 17:23:49] testing.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:49] testing.INFO: Local development environment detected.  
+[2026-04-09 17:23:49] testing.INFO: Identified Organization from default organization selected in DB => 5b17a537-52a6-4d57-a418-05bd6d6fffcc  
+[2026-04-09 17:23:49] testing.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:49] testing.ERROR: Unable to set Organization ID as organizations table doesn't exist on DB  
+[2026-04-09 17:23:49] testing.ERROR: Unable to set Organization ID as organizations table doesn't exist on DB  
+[2026-04-09 17:23:49] testing.DEBUG: Creating event for {"org":"app","domain":"test","full_url":"www.app.test","subdomain":"sub","is_local_default_organization":true,"created_at":"2026-04-09T17:23:49.000000Z","updated_at":"2026-04-09T17:23:49.000000Z"} detected  
+[2026-04-09 17:23:49] testing.DEBUG: Primary GUID created == c7dc3d33-58cb-45ff-b03c-8c66e50b1aad  
+[2026-04-09 17:23:49] testing.DEBUG: Creating event for {"key":"ict-admin","long_name":"ICT Admin","email":"ict-admin@app.com","telephone":"07085554141","physical_location":"2nd Floor, Room 20 - 28","organization_id":"c7dc3d33-58cb-45ff-b03c-8c66e50b1aad"} detected  
+[2026-04-09 17:23:49] testing.DEBUG: Primary GUID created == 42b3f2c6-a1aa-451b-a22f-410c53fd3c0b  
+[2026-04-09 17:23:49] testing.DEBUG: Creating event for {"email":"admin@app.com","telephone":"07063321200","first_name":"Admin","last_name":"Admin","organization_id":"c7dc3d33-58cb-45ff-b03c-8c66e50b1aad","last_loggedin_at":"2026-04-09T17:23:49.000000Z","full_name":" Admin, Admin "} detected  
+[2026-04-09 17:23:49] testing.DEBUG: Primary GUID created == cd3a539b-4e17-4612-8f1b-8cc766eef906  
+[2026-04-09 17:23:49] testing.INFO: Local development environment detected.  
+[2026-04-09 17:23:49] testing.INFO: Identified Organization from default organization selected in DB => c7dc3d33-58cb-45ff-b03c-8c66e50b1aad  
+[2026-04-09 17:23:49] testing.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:49] testing.DEBUG: Creating event for {"organization_id":"c7dc3d33-58cb-45ff-b03c-8c66e50b1aad","status":"active","offer_title":"test@app.com"} detected  
+[2026-04-09 17:23:49] testing.DEBUG: Primary GUID created == 5edae352-ace3-4a44-9410-8bd925d49a11  
+[2026-04-09 17:23:49] testing.ERROR: Unable to set Organization ID as organizations table doesn't exist on DB  
+[2026-04-09 17:23:49] testing.ERROR: Unable to set Organization ID as organizations table doesn't exist on DB  
+[2026-04-09 17:23:49] testing.DEBUG: Creating event for {"org":"app","domain":"test","full_url":"www.app.test","subdomain":"sub","is_local_default_organization":true,"created_at":"2026-04-09T17:23:49.000000Z","updated_at":"2026-04-09T17:23:49.000000Z"} detected  
+[2026-04-09 17:23:49] testing.DEBUG: Primary GUID created == 2f7831e0-2ae9-4d80-8e3b-a1f133868624  
+[2026-04-09 17:23:49] testing.DEBUG: Creating event for {"key":"ict-admin","long_name":"ICT Admin","email":"ict-admin@app.com","telephone":"07085554141","physical_location":"2nd Floor, Room 20 - 28","organization_id":"2f7831e0-2ae9-4d80-8e3b-a1f133868624"} detected  
+[2026-04-09 17:23:49] testing.DEBUG: Primary GUID created == 407d0a3f-212b-4965-9178-18c6b251b3a0  
+[2026-04-09 17:23:49] testing.DEBUG: Creating event for {"email":"admin@app.com","telephone":"07063321200","first_name":"Admin","last_name":"Admin","organization_id":"2f7831e0-2ae9-4d80-8e3b-a1f133868624","last_loggedin_at":"2026-04-09T17:23:49.000000Z","full_name":" Admin, Admin "} detected  
+[2026-04-09 17:23:49] testing.DEBUG: Primary GUID created == 9adf1540-3f6d-4101-80a4-f6dbe4a9644e  
+[2026-04-09 17:23:49] testing.ERROR: Unable to set Organization ID as organizations table doesn't exist on DB  
+[2026-04-09 17:23:49] testing.ERROR: Unable to set Organization ID as organizations table doesn't exist on DB  
+[2026-04-09 17:23:49] testing.DEBUG: Creating event for {"org":"app","domain":"test","full_url":"www.app.test","subdomain":"sub","is_local_default_organization":true,"created_at":"2026-04-09T17:23:49.000000Z","updated_at":"2026-04-09T17:23:49.000000Z"} detected  
+[2026-04-09 17:23:49] testing.DEBUG: Primary GUID created == 02ad2735-39f0-4a4a-9a87-d6b1349e0650  
+[2026-04-09 17:23:49] testing.DEBUG: Creating event for {"key":"ict-admin","long_name":"ICT Admin","email":"ict-admin@app.com","telephone":"07085554141","physical_location":"2nd Floor, Room 20 - 28","organization_id":"02ad2735-39f0-4a4a-9a87-d6b1349e0650"} detected  
+[2026-04-09 17:23:49] testing.DEBUG: Primary GUID created == ac71b034-d2b9-4a55-8275-5aa64160146f  
+[2026-04-09 17:23:49] testing.DEBUG: Creating event for {"email":"admin@app.com","telephone":"07063321200","first_name":"Admin","last_name":"Admin","organization_id":"02ad2735-39f0-4a4a-9a87-d6b1349e0650","last_loggedin_at":"2026-04-09T17:23:49.000000Z","full_name":" Admin, Admin "} detected  
+[2026-04-09 17:23:49] testing.DEBUG: Primary GUID created == 27659abf-24e1-4523-bd07-068fe0811d43  
+[2026-04-09 17:23:49] testing.INFO: Local development environment detected.  
+[2026-04-09 17:23:49] testing.INFO: Identified Organization from default organization selected in DB => 02ad2735-39f0-4a4a-9a87-d6b1349e0650  
+[2026-04-09 17:23:49] testing.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:49] testing.DEBUG: Creating event for {"organization_id":"02ad2735-39f0-4a4a-9a87-d6b1349e0650","status":"active","offer_title":"test@app.com"} detected  
+[2026-04-09 17:23:49] testing.DEBUG: Primary GUID created == cbf85d60-1bd0-4d39-8535-b92d7794fb8d  
+[2026-04-09 17:23:49] testing.ERROR: Unable to set Organization ID as organizations table doesn't exist on DB  
+[2026-04-09 17:23:49] testing.ERROR: Unable to set Organization ID as organizations table doesn't exist on DB  
+[2026-04-09 17:23:49] testing.DEBUG: Creating event for {"org":"app","domain":"test","full_url":"www.app.test","subdomain":"sub","is_local_default_organization":true,"created_at":"2026-04-09T17:23:49.000000Z","updated_at":"2026-04-09T17:23:49.000000Z"} detected  
+[2026-04-09 17:23:49] testing.DEBUG: Primary GUID created == b3f52bba-4891-478d-9e80-819809349256  
+[2026-04-09 17:23:49] testing.DEBUG: Creating event for {"key":"ict-admin","long_name":"ICT Admin","email":"ict-admin@app.com","telephone":"07085554141","physical_location":"2nd Floor, Room 20 - 28","organization_id":"b3f52bba-4891-478d-9e80-819809349256"} detected  
+[2026-04-09 17:23:49] testing.DEBUG: Primary GUID created == 968cbdae-b86d-454d-b5b8-2a04957cdf81  
+[2026-04-09 17:23:49] testing.DEBUG: Creating event for {"email":"admin@app.com","telephone":"07063321200","first_name":"Admin","last_name":"Admin","organization_id":"b3f52bba-4891-478d-9e80-819809349256","last_loggedin_at":"2026-04-09T17:23:49.000000Z","full_name":" Admin, Admin "} detected  
+[2026-04-09 17:23:49] testing.DEBUG: Primary GUID created == 241eef88-c33d-4d94-b21d-9ab00405acb6  
+[2026-04-09 17:23:49] testing.INFO: Local development environment detected.  
+[2026-04-09 17:23:49] testing.INFO: Identified Organization from default organization selected in DB => b3f52bba-4891-478d-9e80-819809349256  
+[2026-04-09 17:23:49] testing.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:49] testing.DEBUG: Creating event for {"organization_id":"b3f52bba-4891-478d-9e80-819809349256","status":"active","offer_title":"test@app.com"} detected  
+[2026-04-09 17:23:49] testing.DEBUG: Primary GUID created == 386a9b72-1090-4544-9dde-e6ae97b368e3  
+[2026-04-09 17:23:49] testing.INFO: Local development environment detected.  
+[2026-04-09 17:23:49] testing.INFO: Identified Organization from default organization selected in DB => b3f52bba-4891-478d-9e80-819809349256  
+[2026-04-09 17:23:49] testing.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:49] testing.DEBUG: Creating event for {"organization_id":"b3f52bba-4891-478d-9e80-819809349256","status":"active","broker_code":"29JSK","full_name":"Johnny Smart","short_name":"BEB"} detected  
+[2026-04-09 17:23:49] testing.DEBUG: Primary GUID created == da688270-3cba-4142-b63e-11e6ea5b2fbf  
+[2026-04-09 17:23:49] testing.INFO: Local development environment detected.  
+[2026-04-09 17:23:49] testing.INFO: Identified Organization from default organization selected in DB => b3f52bba-4891-478d-9e80-819809349256  
+[2026-04-09 17:23:49] testing.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:49] testing.DEBUG: Creating event for {"offer_id":"386a9b72-1090-4544-9dde-e6ae97b368e3","organization_id":"b3f52bba-4891-478d-9e80-819809349256","user_id":"241eef88-c33d-4d94-b21d-9ab00405acb6","broker_id":"da688270-3cba-4142-b63e-11e6ea5b2fbf","broker_code":"29JSK","broker_name":"TEST","status":"active","price_per_unit":"1.00","total_price":"10.00","interest_rate_pct":"3.00","offer_start_date":"2026-04-23","offer_end_date":"15","offer_settlement_date":"2026-04-30","offer_maturity_date":"2026-04-30","investor_email":"john.doe@test.com","first_name":"Johnny","middle_name":"Jane","last_name":"Doe","origin_geo_zone":"sabongari","origin_lga":"oyi","address_street":"1st avenue","address_town":"gabon","address_state":"Kastina","bank_account_name":"James Atuma","bank_account_number":"0019283994","bank_name":"First bank","bank_verification_number":"2223849203","national_id_number":"900192JHS","cscs_id_number":"8394H","chn_id_number":"PSWY2893"} detected  
+[2026-04-09 17:23:49] testing.DEBUG: Primary GUID created == a47e370e-c8af-4cf9-8cf2-5b5eca70383b  
+[2026-04-09 17:23:49] testing.INFO: Local development environment detected.  
+[2026-04-09 17:23:49] testing.INFO: Identified Organization from default organization selected in DB => b3f52bba-4891-478d-9e80-819809349256  
+[2026-04-09 17:23:49] testing.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:49] testing.INFO: Local development environment detected.  
+[2026-04-09 17:23:49] testing.INFO: Identified Organization from default organization selected in DB => b3f52bba-4891-478d-9e80-819809349256  
+[2026-04-09 17:23:49] testing.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:49] testing.ERROR: Unable to set Organization ID as organizations table doesn't exist on DB  
+[2026-04-09 17:23:49] testing.ERROR: Unable to set Organization ID as organizations table doesn't exist on DB  
+[2026-04-09 17:23:49] testing.DEBUG: Creating event for {"org":"app","domain":"test","full_url":"www.app.test","subdomain":"sub","is_local_default_organization":true,"created_at":"2026-04-09T17:23:49.000000Z","updated_at":"2026-04-09T17:23:49.000000Z"} detected  
+[2026-04-09 17:23:49] testing.DEBUG: Primary GUID created == 4b8e8130-1d2e-4695-b011-7c1d6c426928  
+[2026-04-09 17:23:49] testing.DEBUG: Creating event for {"key":"ict-admin","long_name":"ICT Admin","email":"ict-admin@app.com","telephone":"07085554141","physical_location":"2nd Floor, Room 20 - 28","organization_id":"4b8e8130-1d2e-4695-b011-7c1d6c426928"} detected  
+[2026-04-09 17:23:49] testing.DEBUG: Primary GUID created == 4d9cf71a-2b65-46ab-9c61-48c70fa81d7d  
+[2026-04-09 17:23:49] testing.DEBUG: Creating event for {"email":"admin@app.com","telephone":"07063321200","first_name":"Admin","last_name":"Admin","organization_id":"4b8e8130-1d2e-4695-b011-7c1d6c426928","last_loggedin_at":"2026-04-09T17:23:49.000000Z","full_name":" Admin, Admin "} detected  
+[2026-04-09 17:23:49] testing.DEBUG: Primary GUID created == 0c123477-955d-4cf2-9321-9332d5cfd645  
+[2026-04-09 17:23:49] testing.INFO: Local development environment detected.  
+[2026-04-09 17:23:49] testing.INFO: Identified Organization from default organization selected in DB => 4b8e8130-1d2e-4695-b011-7c1d6c426928  
+[2026-04-09 17:23:49] testing.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:49] testing.DEBUG: Creating event for {"organization_id":"4b8e8130-1d2e-4695-b011-7c1d6c426928","status":"active","offer_title":"test@app.com"} detected  
+[2026-04-09 17:23:49] testing.DEBUG: Primary GUID created == 2151ae5b-524d-499f-b32c-b71e312aad0a  
+[2026-04-09 17:23:49] testing.INFO: Local development environment detected.  
+[2026-04-09 17:23:49] testing.INFO: Identified Organization from default organization selected in DB => 4b8e8130-1d2e-4695-b011-7c1d6c426928  
+[2026-04-09 17:23:49] testing.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:49] testing.DEBUG: Creating event for {"organization_id":"4b8e8130-1d2e-4695-b011-7c1d6c426928","offer_id":"2151ae5b-524d-499f-b32c-b71e312aad0a","user_id":"0c123477-955d-4cf2-9321-9332d5cfd645","status":"active","price_per_unit":"3.00","total_price":"200.00"} detected  
+[2026-04-09 17:23:49] testing.DEBUG: Primary GUID created == e68a048a-4990-446e-8c4d-e51cbfecd850  
+[2026-04-09 17:23:49] testing.INFO: Local development environment detected.  
+[2026-04-09 17:23:49] testing.INFO: Identified Organization from default organization selected in DB => 4b8e8130-1d2e-4695-b011-7c1d6c426928  
+[2026-04-09 17:23:49] testing.INFO: Organization Loaded in Tenant Manager => app/test  
+[2026-04-09 17:23:49] testing.INFO: Local development environment detected.  
+[2026-04-09 17:23:49] testing.INFO: Identified Organization from default organization selected in DB => 4b8e8130-1d2e-4695-b011-7c1d6c426928  
+[2026-04-09 17:23:49] testing.INFO: Organization Loaded in Tenant Manager => app/test  

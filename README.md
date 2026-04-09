@@ -3,7 +3,7 @@
 ## Installation
 * Clone repository `git clone https://github.com/josmarh/hasob-backend-assessment`
 * Move into project path `cd hasob-backend-assessment`
-* Run composer update from inside <strong>hasob-foundation-core-bs-5</strong> package and then from inside <strong>dmo-savings-bond-module</strong>, and then from inside <strong>dmo-savings-bond-portal</strong>. This should resolve your package dependencies.
+* Run `composer update or install` from inside <strong>hasob-foundation-core-bs-5</strong> package and then from inside <strong>dmo-savings-bond-module</strong>, and then from inside <strong>dmo-savings-bond-portal</strong>. This should resolve your package dependencies.
 * Create DB and copy .env.example to .env `cp .env.example .env` in <strong>dmo-savings-bond-portal</strong>, ensure you have setup your local database
 * Generate APP_KEY `php artisan key:generate`
 * Run migration `php artisan migrate`
@@ -12,7 +12,7 @@
 ## Assessment Task
 This task is focused on only the Bond Offer entity, its model, controllers, events, listeners, and user interfaces
 
-<strong>Test cases:</strong>
+<strong>Test Cases:</strong>
 
 * CRUD test to ensure the model creates a record, retrieves records, updates records, and delete records.
 * Relationship tests to ensure that the relationship functions in the models return the appropriate relationships.

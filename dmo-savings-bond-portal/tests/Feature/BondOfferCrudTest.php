@@ -6,7 +6,7 @@ use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Foundation\Testing\WithFaker;
 use Tests\TestCase;
 
-class BondOfferFeatureTest extends TestCase
+class BondOfferCrudTest extends TestCase
 {
     use RefreshDatabase;
 
