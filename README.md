@@ -10,7 +10,7 @@
 * Run app `php artisan serve`
 
 ## Assessment Task
-<p>This task is focused on only the Bond Offer entity, its model, controllers, events, listeners, and user interfaces</p>
+This task is focused on only the Bond Offer entity, its model, controllers, events, listeners, and user interfaces
 
 <strong>Test cases:</strong>
 
@@ -18,7 +18,7 @@
 * Relationship tests to ensure that the relationship functions in the models return the appropriate relationships.
 * Event/Listener test to ensure that the events are being raised and fired correctly.
 
-<p>To run test, cd into <strong>dmo-savings-bond-portal</strong> and run `php artisan test`</p>
+To run test, cd into <strong>dmo-savings-bond-portal</strong> and run `php artisan test`
 
 <strong>UI Improvement:</strong>
 
@@ -26,7 +26,7 @@
 * The create/edit user interface
 * The detail page, showing the entity and its related records.
 
-<p>To review UI update: </p> 
+To review UI update:
 
 * Login to <strong>dmo-savings-bond-portal</strong> using the following credentials `admin@app.com|password`.
 * Navigate to SavingsBond Admin > Bond Offers
